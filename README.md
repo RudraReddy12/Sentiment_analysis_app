@@ -1,4 +1,4 @@
-#  Sentiment Analysis on User Reviews about Shuttle Bats
+#  Sentiment Analysis on Flipkart user reviews
 
 ##  Project Overview  
 This project focuses on performing **Sentiment Analysis** on user reviews related to **Shuttle Bats**. The goal is to classify customer feedback into categories such as **positive, negative, or neutral**, helping to understand user satisfaction and identify areas for improvement.
